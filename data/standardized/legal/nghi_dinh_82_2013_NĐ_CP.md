@@ -1,0 +1,7 @@
+---
+source: nghi_dinh_82_2013_NĐ_CP.pdf
+type: legal
+converted: 2026-06-08
+---
+
+                        www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn                                                   www.LuatVietnam.vn
